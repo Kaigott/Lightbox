@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LE RTDUW S2WM")(type "KiCad")(uri "${KIPRJMOD}/libs/LE RTDUW S2WM.kicad_sym")(options "")(descr ""))
+)
